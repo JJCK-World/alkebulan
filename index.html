@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ALKEBULAN, média indépendant consacré aux histoires, civilisations, mythologies, peuples, langues et patrimoines naturels de l’Afrique.">
+  <meta name="theme-color" content="#14231b">
+  <title>ALKEBULAN — Les mémoires de l’Afrique</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="header">
+  <a class="brand" href="#accueil">
+    <span class="brand-name">ALKEBULAN</span>
+    <span class="brand-sub">Les mémoires de l’Afrique</span>
+  </a>
+
+  <button class="menu-button" aria-expanded="false" aria-controls="navigation">Menu ☰</button>
+
+  <nav id="navigation" aria-label="Navigation principale">
+    <a href="#accueil">Accueil</a>
+    <a href="#rubriques">Rubriques</a>
+    <a href="#publications">Publications</a>
+    <a href="#programme">Programme</a>
+    <a href="#sources">Sources</a>
+  </nav>
+</header>
+
+<main id="contenu">
+
+  <section id="accueil" class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Média culturel indépendant</p>
+      <h1>L’Afrique<br>à travers les âges.</h1>
+
+      <p class="intro">
+        Explorez les civilisations, les langues, les mythologies et le patrimoine naturel d’un continent aux mémoires multiples.
+      </p>
+
+      <a class="button" href="#publications">
+        Découvrir nos publications
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <p class="motto">
+        Connaître ses origines, comprendre le présent, transmettre l’avenir.
+      </p>
+    </div>
+
+    <figure class="hero-art">
+      <img src="assets/lancement.png"
+           width="1254"
+           height="1254"
+           alt="Illustration symbolique d’Afrique, de ses souverains et de son patrimoine.">
+      <figcaption>Illustration artistique générée par IA.</figcaption>
+    </figure>
+  </section>
+
+  <section class="section" id="rubriques">
+    <div class="section-title">
+      <p class="eyebrow">Explorer</p>
+      <h2>Les mémoires du continent</h2>
+      <p>Sept rendez-vous hebdomadaires, pour découvrir l’Afrique sous toutes ses dimensions.</p>
+    </div>
+
+    <div id="themes" class="theme-grid"></div>
+  </section>
+
+  <section class="section publications" id="publications">
+    <div class="section-title">
+      <p class="eyebrow">Bibliothèque</p>
+      <h2>Nos publications</h2>
+    </div>
+
+    <div class="filters">
+      <label for="recherche">
+        Rechercher un article
+        <input id="recherche" type="search" placeholder="Titre, thème ou mot-clé…">
+      </label>
+
+      <label for="categorie">
+        Rubrique
+        <select id="categorie">
+          <option value="">Toutes les rubriques</option>
+          <option value="Présentation">Présentation</option>
+        </select>
+      </label>
+    </div>
+
+    <p id="resultats" aria-live="polite" class="results"></p>
+
+    <div id="articles"></div>
+
+    <noscript>
+      <p>Activez JavaScript pour consulter les filtres et les articles.</p>
+    </noscript>
+  </section>
+
+  <section class="section" id="programme">
+    <div class="section-title">
+      <p class="eyebrow">Notre rendez-vous quotidien</p>
+      <h2>Le programme de la semaine</h2>
+      <p>Un programme éditorial qui guidera nos futures recherches et publications.</p>
+    </div>
+
+    <div id="calendrier" class="schedule"></div>
+  </section>
+
+  <section class="section sources" id="sources">
+
+    <div class="section-title">
+      <p class="eyebrow">Notre démarche</p>
+      <h2>La mémoire exige de la rigueur.</h2>
+      <p>Nos recherches privilégient les travaux scientifiques, les sources africaines et le croisement des témoignages et des documents.</p>
+    </div>
+
+    <div class="source-grid">
+
+      <a href="https://www.unesco.org/fr/general-history-africa" target="_blank" rel="noopener noreferrer">
+        <strong>UNESCO</strong>
+        <span>Histoire générale de l’Afrique ↗</span>
+      </a>
+
+      <a href="https://www.acalan.org/" target="_blank" rel="noopener noreferrer">
+        <strong>Académie africaine des langues</strong>
+        <span>Langues et patrimoine linguistique ↗</span>
+      </a>
+
+      <a href="https://sahistory.org.za/" target="_blank" rel="noopener noreferrer">
+        <strong>South African History Online</strong>
+        <span>Histoire et documentation ↗</span>
+      </a>
+
+      <a href="https://whc.unesco.org/" target="_blank" rel="noopener noreferrer">
+        <strong>Patrimoine mondial</strong>
+        <span>Sites culturels et naturels ↗</span>
+      </a>
+
+      <a href="https://www.iucnredlist.org/" target="_blank" rel="noopener noreferrer">
+        <strong>UICN</strong>
+        <span>Biodiversité et conservation ↗</span>
+      </a>
+
+      <a href="https://www.britishmuseum.org/" target="_blank" rel="noopener noreferrer">
+        <strong>British Museum</strong>
+        <span>Collections et archéologie ↗</span>
+      </a>
+
+    </div>
+
+    <p class="notice">
+      Nous distinguons les faits historiques, les traditions orales,
+      les croyances et les hypothèses. Le nom ALKEBULAN est employé
+      à titre symbolique ; son origine antique n’est pas historiquement
+      établie.
+    </p>
+
+  </section>
+
+  <section class="about" id="apropos">
+
+    <div>
+      <p class="eyebrow">À propos</p>
+      <h2>Un patrimoine à transmettre.</h2>
+
+      <p>ALKEBULAN est un média culturel et éducatif indépendant fondé le 19 décembre 2026 par Jimmy Jean Charles Kaisse (JJCK).</p>
+    </div>
+
+    <img src="assets/couverture.png"
+         width="1672"
+         height="941"
+         loading="lazy"
+         alt="Identité graphique officielle ALKEBULAN.">
+
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 ALKEBULAN — Jimmy Jean Charles Kaisse (JJCK)</span>
+  <a href="#accueil">Retour en haut ↑</a>
+</footer>
+
+</body>
+</html>
