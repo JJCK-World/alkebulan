@@ -1,10 +1,10 @@
 'use strict';
 
-/* ==========================================
-   ALKEBULAN — LES MÉMOIRES DE L'AFRIQUE
-   VERSION 1.2
-   Copyright © 2026 Jimmy Jean Charles Kaisse
-========================================== */
+/*
+ ALKEBULAN — LES MÉMOIRES DE L’AFRIQUE
+ VERSION 1.3
+ Copyright © 2026 Jimmy Jean Charles Kaisse
+*/
 
 const themes = [
     {
@@ -65,14 +65,9 @@ const themes = [
     }
 ];
 
-
-/* ==========================================
-   BASE DOCUMENTAIRE
-========================================== */
+/* BASE DOCUMENTAIRE */
 
 const articles = [
-
-    /* PRÉSENTATION */
 
     {
         title: 'Bienvenue sur ALKEBULAN — Les mémoires de l’Afrique',
@@ -109,16 +104,13 @@ const articles = [
         author: 'Jimmy Jean Charles Kaisse (JJCK)'
     },
 
-
-    /* ======================================
-       ROIS ET REINES — ANTIQUITÉ
-    ====================================== */
+    /* SCORPION IER */
 
     {
         title: 'Scorpion Ier — Aux origines de la royauté africaine',
         category: 'Rois et reines',
         date: '2026-12-20',
-        image: 'assets/couverture.png',
+        image: 'assets/scorpion-ier.png',
         keywords: 'Scorpion Ier Egypte Abydos antiquite roi Nil Naqada',
 
         excerpt: 'À la découverte des origines de la royauté africaine, il y a plus de cinq millénaires.',
@@ -163,14 +155,13 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-
-    /* ROIS ET REINES — MOYEN ÂGE */
+    /* MANSA MOUSSA */
 
     {
         title: 'Mansa Moussa — Le souverain de l’Empire du Mali',
         category: 'Rois et reines',
         date: '2026-12-20',
-        image: 'assets/couverture.png',
+        image: 'assets/mansa-moussa.png',
         keywords: 'Mansa Moussa Kankan Musa Mali souverain or',
 
         excerpt: 'Découvrez l’un des souverains les plus célèbres de l’histoire africaine.',
@@ -197,8 +188,7 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-
-    /* ROYAUMES ET EMPIRES */
+    /* EMPIRE DU MALI */
 
     {
         title: 'L’Empire du Mali — Une grande puissance africaine',
@@ -235,7 +225,6 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-
     /* MYTHOLOGIES */
 
     {
@@ -269,8 +258,7 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-
-    /* GUERRIERS ET RÉSISTANCES */
+    /* GUERRIERS */
 
     {
         title: 'Les Agojie — Les guerrières du Dahomey',
@@ -303,8 +291,7 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-
-    /* PEUPLES ET LANGUES */
+    /* LANGUES */
 
     {
         title: 'Le kiswahili — Une langue qui unit les peuples',
@@ -325,11 +312,8 @@ const articles = [
             'L’UNESCO célèbre la Journée mondiale du kiswahili chaque 7 juillet.',
 
             'Jambo : Bonjour.',
-
             'Asante : Merci.',
-
             'Rafiki : Ami.',
-
             'Karibu : Bienvenue.'
         ],
 
@@ -342,7 +326,6 @@ const articles = [
 
         author: 'ALKEBULAN — JJCK'
     },
-
 
     /* FAUNE ET FLORE */
 
@@ -377,7 +360,6 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-
     /* SCIENCES ET PATRIMOINE */
 
     {
@@ -410,50 +392,38 @@ const articles = [
 
         author: 'ALKEBULAN — JJCK'
     }
-
 ];
 
-
-/* ==========================================
-   OUTILS INTERNES
-========================================== */
+/* OUTILS INTERNES */
 
 const $ = id => document.getElementById(id);
 
 function el(tag, text, cls) {
-
     const e = document.createElement(tag);
 
     if (text) e.textContent = text;
-
     if (cls) e.className = cls;
 
     return e;
 }
 
 function norm(text) {
-
     return String(text || '')
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
         .toLowerCase();
 }
 
-
-/* ==========================================
-   RUBRIQUES ET CALENDRIER
-========================================== */
+/* RUBRIQUES ET CALENDRIER */
 
 themes.forEach(t => {
 
     const option = el('option', t.category);
-
     option.value = t.category;
 
     $('categorie').append(option);
 
     const card = el('button', null, 'theme');
-
     card.type = 'button';
 
     card.append(
@@ -465,7 +435,6 @@ themes.forEach(t => {
     card.addEventListener('click', () => {
 
         $('categorie').value = t.category;
-
         $('recherche').value = '';
 
         render();
@@ -490,10 +459,7 @@ themes.forEach(t => {
 
 });
 
-
-/* ==========================================
-   MOTEUR DE RECHERCHE
-========================================== */
+/* MOTEUR DE RECHERCHE */
 
 function render() {
 
@@ -542,7 +508,6 @@ function render() {
         return;
     }
 
-
     /* AFFICHAGE DES PUBLICATIONS */
 
     found.forEach(a => {
@@ -557,14 +522,14 @@ function render() {
 
         img.src = a.image;
 
-        img.alt = 'Illustration générale ALKEBULAN';
+        img.alt = a.image === 'assets/couverture.png'
+            ? 'Illustration générale ALKEBULAN'
+            : 'Illustration artistique — ' + a.title;
 
         img.loading = 'lazy';
 
         img.addEventListener('error', () => {
-
             img.hidden = true;
-
         }, { once: true });
 
         const copy = el(
@@ -594,11 +559,8 @@ function render() {
         );
 
         a.body.forEach(p => {
-
             details.append(el('p', p));
-
         });
-
 
         /* RÉFÉRENCES DOCUMENTAIRES */
 
@@ -620,26 +582,24 @@ function render() {
                 );
 
                 link.href = source.url;
-
                 link.target = '_blank';
-
                 link.rel = 'noopener noreferrer';
 
                 item.append(link);
-
                 sourceList.append(item);
 
             });
 
             details.append(sourceList);
-
         }
 
         details.append(
             el('p', '— ' + a.author),
             el(
                 'p',
-                'Illustration artistique générale générée par IA.',
+                a.category === 'Rois et reines'
+                    ? 'Illustration artistique générée par IA ; portrait non authentifié.'
+                    : 'Illustration artistique générale générée par IA.',
                 'credit'
             )
         );
@@ -660,10 +620,7 @@ function render() {
 
 }
 
-
-/* ==========================================
-   ÉVÉNEMENTS
-========================================== */
+/* ÉVÉNEMENTS */
 
 $('recherche').addEventListener(
     'input',
@@ -677,10 +634,7 @@ $('categorie').addEventListener(
 
 render();
 
-
-/* ==========================================
-   MENU MOBILE
-========================================== */
+/* MENU MOBILE */
 
 const button = document.querySelector(
     '.menu-button'
@@ -714,9 +668,7 @@ nav.querySelectorAll('a').forEach(a => {
 
 });
 
-
-/* ==========================================
-   ALKEBULAN VERSION 1.2
-   FIN DU PROGRAMME
-   Copyright © 2026 JJCK
-========================================== */
+/*
+ ALKEBULAN VERSION 1.3
+ Copyright © 2026 JJCK
+*/
