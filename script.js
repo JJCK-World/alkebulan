@@ -2,7 +2,7 @@
 
 /*
  ALKEBULAN — LES MÉMOIRES DE L’AFRIQUE
- VERSION 1.3
+ VERSION 1.4
  Copyright © 2026 Jimmy Jean Charles Kaisse
 */
 
@@ -65,9 +65,13 @@ const themes = [
     }
 ];
 
-/* BASE DOCUMENTAIRE */
+/* ==========================================
+   BASE DOCUMENTAIRE
+========================================== */
 
 const articles = [
+
+    /* PRÉSENTATION */
 
     {
         title: 'Bienvenue sur ALKEBULAN — Les mémoires de l’Afrique',
@@ -258,7 +262,7 @@ const articles = [
         author: 'ALKEBULAN — JJCK'
     },
 
-    /* GUERRIERS */
+    /* GUERRIÈRES DU DAHOMEY */
 
     {
         title: 'Les Agojie — Les guerrières du Dahomey',
@@ -391,39 +395,242 @@ const articles = [
         ],
 
         author: 'ALKEBULAN — JJCK'
+    },
+
+    /* ======================================
+       MÉMOIRES DE L’OCÉAN INDIEN
+       LES CHEFS MARRONS DE LA RÉUNION
+    ====================================== */
+
+    {
+        title: 'Le Royaume de l’intérieur — Les chefs marrons de La Réunion',
+        category: 'Guerriers et résistances',
+        date: '2026-12-20',
+        image: null,
+
+        keywords: 'Marronnage Madagascar Réunion Bourbon Anchaing Saina Pitsana Dimitile Cimendef Marianne Héva Laverdure Sarlave Sarcemate Julien Tafika Mainty',
+
+        excerpt: 'Des communautés libres aux résistances organisées, à la découverte des hommes et des femmes qui ont défié l’esclavage dans les Hauts.',
+
+        body: [
+            'Au XVIIIe siècle, des personnes réduites en esclavage, notamment originaires de Madagascar et d’Afrique orientale, se soustraient aux plantations et fondent des communautés dans les montagnes de Bourbon, aujourd’hui La Réunion.',
+
+            'Les rapports coloniaux attestent des chefs et des groupes organisés. L’expression « Royaume de l’intérieur » désigne cet ensemble de communautés ; elle ne prouve pas l’existence d’un État unifié aux frontières fixes.',
+
+            'Anchaing, associé au nom Saina par certaines recherches, appartient à la mémoire des premiers marrons malgaches. Héva est sa compagne dans la tradition orale. Le récit de leur vie mêle histoire et légende.',
+
+            'Pitsana, également rapproché du personnage du roi Pitre, est mentionné comme chef marron dans une étude qui rapporte une condamnation en 1705.',
+
+            'Dimitile est cité comme capitaine marron. En 1752, les rapports coloniaux mentionnent le roi Laverdure, la reine Sarlave et le lieutenant Sarcemate.',
+
+            'Julien apparaît dans les sources comme un chef marron, désigné par un terme colonial alors employé pour des personnes originaires du continent africain. Son peuple et son lieu de naissance précis ne sont pas établis.',
+
+            'Cimendef et Marianne appartiennent à la mémoire du marronnage ; la tradition présente Cimendef comme originaire de Madagascar. Leur biographie doit être distinguée de la légende.',
+
+            'Une étude publiée sur le portail départemental évoque également la Tafika Mainty, organisation militaire des marrons. C’est une piste de recherche : son fonctionnement précis et la carrière militaire antérieure de chaque membre restent à documenter.',
+
+            'Ces figures illustrent la résistance à l’esclavage. Il ne faut toutefois pas présumer que tous les chefs marrons avaient été guerriers avant leur déportation.'
+        ],
+
+        sources: [
+            {
+                name: 'Portail esclavage Réunion — La résistance des esclaves à l’île Bourbon',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/l-esclavage/resistances-a-l-esclavage/la-resistance-des-esclaves-a-l-ile-bourbon-la-reunion/'
+            },
+            {
+                name: 'Portail esclavage Réunion — Dans la nuit de l’esclavage, la lumière forte du maronage',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/l-esclavage/resistances-a-l-esclavage/dans-la-nuit-de-lesclavage-la-lumiere-forte-du-marronnage/'
+            },
+            {
+                name: 'Marie-Ange Payet — La femme dans le marronnage à La Réunion',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/l-esclavage/resistances-a-l-esclavage/la-femme-dans-le-marronnage-a-la-reunion/'
+            },
+            {
+                name: 'Portail esclavage Réunion — Le maronage à l’île Bourbon au XVIIIe siècle',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/l-esclavage/resistances-a-l-esclavage/le-maronage-a-lile-bourbon-au-xviiie-siecle/'
+            },
+            {
+                name: 'Portail esclavage Réunion — Cimendef et Marianne, lieu de mémoire',
+                url: 'https://www.portail-esclavage-reunion.fr/lieux-de-memoire/famille-marronnecimendef-et-marianne/'
+            },
+            {
+                name: 'Conseil départemental de La Réunion — L’esclavage à Bourbon',
+                url: 'https://www.portail-esclavage-reunion.fr/wp-content/uploads/2019/05/L-esclavage-a-bourbon.pdf'
+            }
+        ],
+
+        author: 'ALKEBULAN — JJCK'
+    },
+
+    /* ISAAC ET DIAMFALAM */
+
+    {
+        title: 'Isaac et Diamfalam — Deux captifs malgaches à Bourbon',
+        category: 'Guerriers et résistances',
+        date: '2026-12-20',
+        image: null,
+
+        keywords: 'Isaac Diamfalam Athanase Madagascar Saint-Louis Gol Bourbon esclavage archives 1793',
+
+        excerpt: 'Deux noms retrouvés dans les archives judiciaires, qui éclairent les conséquences des conflits malgaches et la déportation à La Réunion.',
+
+        body: [
+            'Isaac et Diamfalam étaient nés à Madagascar. Selon l’étude historique, les violences des affrontements sur la Grande Île les ont conduits à être vendus à des négociants français puis emmenés à Bourbon.',
+
+            'Ils sont achetés vers 1790 par Noël Nativel et contraints de travailler dans la région de Saint-Louis, près de la ravine du Gol.',
+
+            'Diamfalam reçoit le nom colonial Athanase. Les deux hommes s’opposent à l’apprentissage du français et ne reçoivent pas le baptême dans la période documentée.',
+
+            'Leur histoire est connue grâce à une affaire judiciaire conservée aux Archives départementales de La Réunion : cote ADR L 449, affaire Noël Nativel, 1792-1793.',
+
+            'Ce dossier renseigne leur déportation et leur résistance. Il ne permet pas de confirmer qu’ils exerçaient une fonction militaire à Madagascar.'
+        ],
+
+        sources: [
+            {
+                name: 'Portail esclavage Réunion — Esclavage et culture de la violence à Saint-Louis (1770-1848)',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/l-esclavage/condition-et-vie-quotidienne-de-lesclave/esclavage-et-culture-de-la-violence-a-saint-louis-1770-1848/'
+            },
+            {
+                name: 'Portail esclavage Réunion — D’où provenaient les esclaves de Bourbon ?',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/la-traite-des-esclaves/origine-des-esclaves-de-bourbon-2/origine-des-esclaves-de-bourbon/'
+            },
+            {
+                name: 'Archives départementales de La Réunion — Archives en ligne',
+                url: 'https://departement974.fr/actualite/les-archives-en-ligne-archives-departementales'
+            }
+        ],
+
+        author: 'ALKEBULAN — JJCK'
+    },
+
+    /* LES IDENTITÉS AFRICAINES RETROUVÉES */
+
+    {
+        title: 'Les noms retrouvés — Du Mozambique à La Réunion',
+        category: 'Peuples et langues',
+        date: '2026-12-20',
+        image: null,
+
+        keywords: 'Mozambique Malawi Maravi Yao Mtchirima Thomas Mkūto Germain Malāssi Onsinānga Virginie Inhambane Froberville langues esclavage',
+
+        excerpt: 'Retrouver les identités africaines effacées par la traite grâce à des témoignages recueillis à Bourbon en 1845.',
+
+        body: [
+            'En 1845, Eugène Huet de Froberville recueille à Bourbon des informations linguistiques auprès de personnes originaires d’Afrique orientale toujours soumises à l’esclavage.',
+
+            'Mtchirima, renommé Thomas à Bourbon, appartient au groupe maravi. Né dans l’actuel Mozambique, il est déporté adolescent, vers 1825. Il transmet à Froberville un vocabulaire de sa langue d’origine.',
+
+            'Mkūto, baptisé Germain, est originaire du peuple yao. Il est interrogé à Sainte-Marie et communique de nombreux mots de sa langue.',
+
+            'Malāssi et Onsinānga transmettent à Saint-Denis des vocabulaires associés à leurs origines dans le sud du Mozambique.',
+
+            'Virginie, probablement originaire des environs d’Inhambane, transmet des connaissances linguistiques et culturelles. Les registres la situent à Saint-Denis en 1848.',
+
+            'Ces personnes sont historiquement documentées ; leur éventuelle activité guerrière avant leur capture n’est pas attestée. Les témoignages préservent toutefois une partie de leur identité et des cultures dont elles furent arrachées.'
+        ],
+
+        sources: [
+            {
+                name: 'Klara Boyer-Rossol — Les esclaves « Mozambiques » à Bourbon, d’après les notes d’Eugène Huet de Froberville',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/la-traite-des-esclaves/origine-des-esclaves-de-bourbon-2/les-esclaves-mozambiques-a-bourbon-dapres-les-notes-manuscrites-deugene-huet-de-froberville-prises-lors-de-son-sejour-dans-lile-en-1845/'
+            },
+            {
+                name: 'Archives départementales de La Réunion — Archives en ligne',
+                url: 'https://departement974.fr/actualite/les-archives-en-ligne-archives-departementales'
+            },
+            {
+                name: 'Registres d’affranchissement de 1832 et registres spéciaux de 1848',
+                url: 'https://www.portail-esclavage-reunion.fr/dossiers-documentaires/registres-identifiant-les-personnes-en-esclavage-dans-les-anciennes-colonies-francaises-1666-1880/'
+            }
+        ],
+
+        author: 'ALKEBULAN — JJCK'
+    },
+
+    /* LA RÉVOLTE DE SAINT-LEU */
+
+    {
+        title: 'Élie et Gilles — La révolte de Saint-Leu de 1811',
+        category: 'Guerriers et résistances',
+        date: '2026-12-20',
+        image: null,
+
+        keywords: 'Élie Gilles Philibert Saint-Leu Réunion Bourbon 1811 révolte marrons abolition',
+
+        excerpt: 'La mémoire des personnes qui se sont soulevées contre le système esclavagiste à Bourbon.',
+
+        body: [
+            'En novembre 1811, une révolte contre l’esclavage éclate à Saint-Leu. Élie et Gilles sont identifiés parmi les meneurs du mouvement.',
+
+            'Philibert fait également partie des personnes dont le parcours est documenté. Les réseaux de solidarité dépassent les limites de Saint-Leu et concernent aussi d’autres communes.',
+
+            'Les Archives départementales conservent notamment les états nominatifs des personnes détenues à Saint-Paul (ADR L495) et des documents relatifs aux réquisitions à Saint-Leu (L482).',
+
+            'L’origine géographique individuelle des meneurs et leur statut antérieur à leur asservissement nécessitent des recherches complémentaires. La révolte constitue en revanche un épisode attesté de résistance à l’esclavage.',
+
+            'Le monument commémoratif inauguré à Saint-Leu en 2011 rappelle aujourd’hui leur lutte pour la liberté.'
+        ],
+
+        sources: [
+            {
+                name: 'Portail esclavage Réunion — La révolte des esclaves de Saint-Leu, novembre 1811',
+                url: 'https://www.portail-esclavage-reunion.fr/documentaires/l-esclavage/resistances-a-l-esclavage/la-revolte-des-esclaves-de-saint-leu-novembre-1811/'
+            },
+            {
+                name: 'Monument en hommage aux esclaves révoltés de 1811',
+                url: 'https://www.portail-esclavage-reunion.fr/lieux-de-memoire/monument-en-hommage-aux-esclaves-revoltes-de-1811/'
+            },
+            {
+                name: 'Archives départementales de La Réunion — Archives en ligne',
+                url: 'https://departement974.fr/actualite/les-archives-en-ligne-archives-departementales'
+            }
+        ],
+
+        author: 'ALKEBULAN — JJCK'
     }
+
 ];
 
-/* OUTILS INTERNES */
+/* ==========================================
+   OUTILS INTERNES
+========================================== */
 
 const $ = id => document.getElementById(id);
 
 function el(tag, text, cls) {
+
     const e = document.createElement(tag);
 
     if (text) e.textContent = text;
+
     if (cls) e.className = cls;
 
     return e;
 }
 
 function norm(text) {
+
     return String(text || '')
         .normalize('NFD')
         .replace(/[\u0300-\u036f]/g, '')
         .toLowerCase();
 }
 
-/* RUBRIQUES ET CALENDRIER */
+/* ==========================================
+   RUBRIQUES ET CALENDRIER
+========================================== */
 
 themes.forEach(t => {
 
     const option = el('option', t.category);
+
     option.value = t.category;
 
     $('categorie').append(option);
 
     const card = el('button', null, 'theme');
+
     card.type = 'button';
 
     card.append(
@@ -435,6 +642,7 @@ themes.forEach(t => {
     card.addEventListener('click', () => {
 
         $('categorie').value = t.category;
+
         $('recherche').value = '';
 
         render();
@@ -459,7 +667,9 @@ themes.forEach(t => {
 
 });
 
-/* MOTEUR DE RECHERCHE */
+/* ==========================================
+   MOTEUR DE RECHERCHE
+========================================== */
 
 function render() {
 
@@ -520,7 +730,7 @@ function render() {
 
         const img = el('img');
 
-        img.src = a.image;
+        if (a.image) img.src = a.image;
 
         img.alt = a.image === 'assets/couverture.png'
             ? 'Illustration générale ALKEBULAN'
@@ -529,7 +739,9 @@ function render() {
         img.loading = 'lazy';
 
         img.addEventListener('error', () => {
+
             img.hidden = true;
+
         }, { once: true });
 
         const copy = el(
@@ -559,7 +771,9 @@ function render() {
         );
 
         a.body.forEach(p => {
+
             details.append(el('p', p));
+
         });
 
         /* RÉFÉRENCES DOCUMENTAIRES */
@@ -582,19 +796,26 @@ function render() {
                 );
 
                 link.href = source.url;
+
                 link.target = '_blank';
+
                 link.rel = 'noopener noreferrer';
 
                 item.append(link);
+
                 sourceList.append(item);
 
             });
 
             details.append(sourceList);
+
         }
 
         details.append(
-            el('p', '— ' + a.author),
+            el('p', '— ' + a.author)
+        );
+
+        if (a.image) details.append(
             el(
                 'p',
                 a.category === 'Rois et reines'
@@ -612,7 +833,20 @@ function render() {
             details
         );
 
-        article.append(img, copy);
+        /* GESTION DES IMAGES */
+
+        if (a.image) {
+
+            article.append(img, copy);
+
+        } else {
+
+            article.style.gridTemplateColumns =
+                'minmax(0, 1fr)';
+
+            article.append(copy);
+
+        }
 
         $('articles').append(article);
 
@@ -620,7 +854,9 @@ function render() {
 
 }
 
-/* ÉVÉNEMENTS */
+/* ==========================================
+   ÉVÉNEMENTS
+========================================== */
 
 $('recherche').addEventListener(
     'input',
@@ -634,7 +870,9 @@ $('categorie').addEventListener(
 
 render();
 
-/* MENU MOBILE */
+/* ==========================================
+   MENU MOBILE
+========================================== */
 
 const button = document.querySelector(
     '.menu-button'
@@ -668,7 +906,8 @@ nav.querySelectorAll('a').forEach(a => {
 
 });
 
-/*
- ALKEBULAN VERSION 1.3
- Copyright © 2026 JJCK
-*/
+/* ==========================================
+   ALKEBULAN VERSION 1.4
+   13 PUBLICATIONS
+   Copyright © 2026 JJCK
+========================================== */
