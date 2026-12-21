@@ -1,353 +1,1340 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
 
-  <meta name="description" content="ALKEBULAN, média indépendant consacré aux histoires, civilisations, mythologies, peuples, langues et patrimoines naturels de l’Afrique.">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
 
-  <meta name="theme-color" content="#14231b">
+    <meta name="theme-color" content="#10271F">
 
-  <title>ALKEBULAN — Les mémoires de l’Afrique</title>
+    <title>ALKEBULAN — Les mémoires de l’Afrique</title>
 
-  <!-- Adresse officielle -->
+    <meta name="description"
+          content="Histoire, éducation, innovation, cultures et développement de l’Afrique.">
 
-  <link rel="canonical" href="https://jjck-world.github.io/alkebulan/">
+    <link rel="canonical"
+          href="https://jjck-world.github.io/alkebulan/">
 
-  <!-- Partage Facebook et réseaux sociaux -->
+    <!-- PARTAGE FACEBOOK -->
 
-  <meta property="og:type" content="website">
+    <meta property="og:type" content="website">
 
-  <meta property="og:site_name" content="ALKEBULAN">
+    <meta property="og:site_name" content="ALKEBULAN">
 
-  <meta property="og:title" content="ALKEBULAN — Les mémoires de l’Afrique">
+    <meta property="og:title"
+          content="ALKEBULAN — Les mémoires de l’Afrique">
 
-  <meta property="og:description" content="Découvrez les civilisations africaines, leurs rois et reines, leurs empires, leurs peuples, leurs langues et leurs mythologies.">
+    <meta property="og:description"
+          content="Histoire • Éducation • Innovation. Ensemble, construisons l’avenir.">
 
-  <meta property="og:url" content="https://jjck-world.github.io/alkebulan/">
+    <meta property="og:url"
+          content="https://jjck-world.github.io/alkebulan/">
 
-  <meta property="og:image" content="https://jjck-world.github.io/alkebulan/assets/partage-facebook.png">
+    <meta property="og:image"
+          content="https://jjck-world.github.io/alkebulan/assets/partage-facebook.png">
 
-  <meta property="og:image:secure_url" content="https://jjck-world.github.io/alkebulan/assets/partage-facebook.png">
+    <meta property="og:image:secure_url"
+          content="https://jjck-world.github.io/alkebulan/assets/partage-facebook.png">
 
-  <meta property="og:image:type" content="image/png">
+    <meta property="og:image:type"
+          content="image/png">
 
-  <meta property="og:image:alt" content="ALKEBULAN — Les mémoires de l’Afrique — The Memories of Africa">
+    <meta property="og:image:alt"
+          content="Identité graphique ALKEBULAN">
 
-  <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale" content="fr_FR">
 
-  <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate"
+          content="en_US">
 
-  <!-- Partage X / Twitter -->
+    <meta name="twitter:card"
+          content="summary_large_image">
 
-  <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title"
+          content="ALKEBULAN — Les mémoires de l’Afrique">
 
-  <meta name="twitter:title" content="ALKEBULAN — Les mémoires de l’Afrique">
+    <meta name="twitter:image"
+          content="https://jjck-world.github.io/alkebulan/assets/partage-facebook.png">
 
-  <meta name="twitter:description" content="Connaître ses origines, comprendre le présent, transmettre l’avenir.">
+    <link rel="icon"
+          type="image/png"
+          href="assets/partage-facebook.png">
 
-  <meta name="twitter:image" content="https://jjck-world.github.io/alkebulan/assets/partage-facebook.png">
+    <link rel="stylesheet" href="style.css">
 
-  <!-- Ressources du site -->
+    <script src="script.js" defer></script>
 
-  <link rel="stylesheet" href="style.css">
+    <style>
 
-  <script src="script.js" defer></script>
+        :root {
+            --bg: #10271F;
+            --deep: #091A14;
+            --panel: #17362A;
+            --gold: #D9B56B;
+            --cream: #F1E8D0;
+            --muted: #C0C9B9;
+            --line: #78643A;
+        }
+
+        body {
+            background: var(--deep);
+        }
+
+        .portal {
+            padding: 45px 5%;
+            text-align: center;
+            background: radial-gradient(
+                ellipse at top,
+                #204434,
+                #091A14 75%
+            );
+            border-bottom: 1px solid var(--gold);
+        }
+
+        .portal-emblem {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .portal-logo {
+            margin: 0;
+            color: var(--gold);
+            font-family: Georgia, serif;
+            font-size: clamp(30px, 8vw, 80px);
+            letter-spacing: 0.06em;
+            line-height: 1.15;
+        }
+
+        .portal-subtitle {
+            font-family: Georgia, serif;
+            font-size: clamp(18px, 4vw, 32px);
+            margin: 10px 0;
+        }
+
+        .portal-image {
+            width: 100%;
+            max-width: 760px;
+            height: auto;
+            margin: 25px auto;
+            display: block;
+            border: 2px solid var(--gold);
+            border-radius: 12px;
+        }
+
+        .portal-mission {
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            font-size: clamp(12px, 2.5vw, 17px);
+            margin: 25px 0;
+        }
+
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            max-width: 1000px;
+            margin: 25px auto;
+        }
+
+        .portal-card {
+            min-width: 0;
+            min-height: 115px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            background: linear-gradient(
+                145deg,
+                #1D3D30,
+                #0C2118
+            );
+            border: 1px solid var(--gold);
+            border-radius: 10px;
+            padding: 14px 8px;
+            color: var(--cream);
+            font-family: Georgia, serif;
+            font-size: clamp(15px, 3vw, 25px);
+            text-align: center;
+            overflow-wrap: anywhere;
+            transition: 0.2s ease;
+        }
+
+        .portal-card:hover,
+        .portal-card:focus-visible {
+            background: #294D39;
+            box-shadow: 0 0 20px #D9B56B33;
+        }
+
+        .portal-icon {
+            font-size: 30px;
+        }
+
+        .portal-motto {
+            font-family: Georgia, serif;
+            font-style: italic;
+            color: var(--gold);
+            max-width: 700px;
+            margin: 30px auto 0;
+        }
+
+        .project-panel {
+            padding: clamp(18px, 4vw, 35px);
+            border: 1px solid var(--gold);
+            border-radius: 12px;
+            background: var(--panel);
+            max-width: 1000px;
+        }
+
+        .project-panel h3 {
+            font-family: Georgia, serif;
+            font-size: clamp(24px, 5vw, 37px);
+            color: var(--gold);
+            margin: 14px 0;
+        }
+
+        .project-status {
+            display: inline-block;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            border-radius: 20px;
+            padding: 6px 14px;
+            font-size: 12px;
+        }
+
+        .project-list {
+            padding-left: 22px;
+        }
+
+        .project-list li {
+            margin-bottom: 10px;
+        }
+
+        .information-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 15px;
+        }
+
+        .information-card {
+            padding: 22px;
+            border: 1px solid var(--line);
+            border-radius: 9px;
+            background: var(--panel);
+        }
+
+        .information-card h3 {
+            color: var(--gold);
+            font-family: Georgia, serif;
+            margin-top: 0;
+        }
+
+        .information-card p {
+            color: var(--muted);
+        }
+
+        #articles {
+            display: grid;
+            gap: 18px;
+        }
+
+        .article img {
+            object-fit: contain;
+            background: var(--deep);
+            max-height: 420px;
+        }
+
+        .article a {
+            color: var(--gold);
+            overflow-wrap: anywhere;
+        }
+
+        .documentary-status {
+            border-left: 3px solid var(--gold);
+            padding: 12px 15px;
+            background: var(--deep);
+        }
+
+        @media (min-width: 1000px) {
+
+            .portal-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+
+        }
+
+        @media (max-width: 600px) {
+
+            .portal {
+                padding: 30px 4%;
+            }
+
+            .portal-card {
+                min-height: 100px;
+            }
+
+            .information-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .portal-card {
+                transition: none;
+            }
+
+        }
+
+    </style>
 
 </head>
 
 <body>
 
-<a class="skip" href="#contenu">Aller au contenu</a>
+<a class="skip" href="#contenu">
+    Aller au contenu
+</a>
 
 <header class="header">
 
-  <a class="brand" href="#accueil">
-    <span class="brand-name">ALKEBULAN</span>
-    <span class="brand-sub">Les mémoires de l’Afrique</span>
-  </a>
+    <a class="brand" href="#accueil">
 
-  <button class="menu-button"
-          aria-expanded="false"
-          aria-controls="navigation">
-    Menu ☰
-  </button>
+        <span class="brand-name">
+            ALKEBULAN
+        </span>
 
-  <nav id="navigation" aria-label="Navigation principale">
+        <span class="brand-sub">
+            Les mémoires de l’Afrique
+        </span>
 
-    <a href="#accueil">Accueil</a>
-    <a href="#rubriques">Rubriques</a>
-    <a href="#publications">Publications</a>
-    <a href="#programme">Programme</a>
-    <a href="#sources">Sources</a>
+    </a>
 
-  </nav>
+    <button class="menu-button"
+            aria-expanded="false"
+            aria-controls="navigation">
+
+        Menu ☰
+
+    </button>
+
+    <nav id="navigation"
+         aria-label="Navigation principale">
+
+        <a href="#accueil">Accueil</a>
+        <a href="#rubriques">Histoire</a>
+        <a href="#publications">Publications</a>
+        <a href="#academie">Académie</a>
+        <a href="#idealab">IDEALAB</a>
+        <a href="#sources">Sources</a>
+
+    </nav>
 
 </header>
 
 <main id="contenu">
 
-  <section id="accueil" class="hero">
+    <!-- PORTAIL PRINCIPAL -->
 
-    <div class="hero-copy">
+    <section class="portal" id="accueil">
 
-      <p class="eyebrow">Média culturel indépendant</p>
+        <div class="portal-emblem">
+            🤜🏽 🌍 🤛🏽
+        </div>
 
-      <h1>L’Afrique<br>à travers les âges.</h1>
+        <h1 class="portal-logo">
+            ALKEBULAN
+        </h1>
 
-      <p class="intro">
-        Explorez les civilisations, les langues, les mythologies et le patrimoine naturel d’un continent aux mémoires multiples.
-      </p>
+        <p class="portal-subtitle">
+            Les mémoires de l’Afrique
+        </p>
 
-      <a class="button" href="#publications">
+        <img class="portal-image"
+             src="assets/partage-facebook.png"
+             alt="Identité graphique ALKEBULAN"
+             fetchpriority="high">
 
-        Découvrir nos publications
+        <p class="portal-mission">
+            Histoire • Éducation • Innovation
+        </p>
 
-        <span aria-hidden="true">→</span>
+        <div class="portal-grid">
 
-      </a>
+            <a class="portal-card"
+               href="#publications"
+               data-category="">
 
-      <p class="motto">
-        Connaître ses origines, comprendre le présent, transmettre l’avenir.
-      </p>
+                <span class="portal-icon">📜</span>
+                Mémoires
 
-    </div>
+            </a>
 
-    <figure class="hero-art">
+            <a class="portal-card"
+               href="#publications"
+               data-category="Royaumes et empires">
 
-      <img src="assets/lancement.png"
-           width="1254"
-           height="1254"
-           alt="Illustration symbolique d’Afrique, de ses souverains et de son patrimoine.">
+                <span class="portal-icon">👑</span>
+                Civilisations
 
-      <figcaption>
-        Illustration artistique générée par IA.
-      </figcaption>
+            </a>
 
-    </figure>
+            <a class="portal-card"
+               href="#academie">
 
-  </section>
+                <span class="portal-icon">🎓</span>
+                Académie
 
-  <section class="section" id="rubriques">
+            </a>
 
-    <div class="section-title">
+            <a class="portal-card"
+               href="#idealab">
 
-      <p class="eyebrow">Explorer</p>
+                <span class="portal-icon">💡</span>
+                IDEALAB
 
-      <h2>Les mémoires du continent</h2>
+            </a>
 
-      <p>
-        Sept rendez-vous hebdomadaires, pour découvrir l’Afrique sous toutes ses dimensions.
-      </p>
+            <a class="portal-card"
+               href="#developpement">
 
-    </div>
+                <span class="portal-icon">📈</span>
+                Développement
 
-    <div id="themes" class="theme-grid"></div>
+            </a>
 
-  </section>
+            <a class="portal-card"
+               href="#publications"
+               data-category="Peuples et langues">
 
-  <section class="section publications" id="publications">
+                <span class="portal-icon">🗣️</span>
+                Langues
 
-    <div class="section-title">
+            </a>
 
-      <p class="eyebrow">Bibliothèque</p>
+            <a class="portal-card"
+               href="#verification">
 
-      <h2>Nos publications</h2>
+                <span class="portal-icon">🛡️</span>
+                Vérification
 
-    </div>
+            </a>
 
-    <div class="filters">
+            <a class="portal-card"
+               href="#afrique2050">
 
-      <label for="recherche">
+                <span class="portal-icon">🌍</span>
+                Afrique 2050
 
-        Rechercher un article
+            </a>
 
-        <input id="recherche"
-               type="search"
-               placeholder="Titre, thème ou mot-clé…">
+        </div>
 
-      </label>
+        <p class="portal-motto">
 
-      <label for="categorie">
+            Se souvenir pour comprendre.<br>
+            Comprendre pour créer.<br>
+            Créer pour transmettre.
 
-        Rubrique
+        </p>
 
-        <select id="categorie">
+    </section>
 
-          <option value="">
-            Toutes les rubriques
-          </option>
+    <!-- RUBRIQUES HISTORIQUES EXISTANTES -->
 
-          <option value="Présentation">
-            Présentation
-          </option>
+    <section class="section" id="rubriques">
 
-        </select>
+        <div class="section-title">
 
-      </label>
+            <p class="eyebrow">
+                Histoire et patrimoine
+            </p>
 
-    </div>
+            <h2>Les mémoires du continent</h2>
 
-    <p id="resultats"
-       aria-live="polite"
-       class="results">
-    </p>
+            <p>
 
-    <div id="articles"></div>
+                Découvrez les souverains,
+                les civilisations, les guerriers,
+                les peuples, les mythologies,
+                les langues et le patrimoine naturel.
 
-    <noscript>
+            </p>
 
-      <p>
-        Activez JavaScript pour consulter les filtres et les articles.
-      </p>
+        </div>
 
-    </noscript>
+        <div id="themes" class="theme-grid"></div>
 
-  </section>
+    </section>
 
-  <section class="section" id="programme">
+    <!-- BIBLIOTHÈQUE EXISTANTE -->
 
-    <div class="section-title">
+    <section class="section publications"
+             id="publications">
 
-      <p class="eyebrow">
-        Notre rendez-vous quotidien
-      </p>
+        <div class="section-title">
 
-      <h2>Le programme de la semaine</h2>
+            <p class="eyebrow">
+                Bibliothèque documentaire
+            </p>
 
-      <p>
-        Un programme éditorial qui guidera nos futures recherches et publications.
-      </p>
+            <h2>Nos publications</h2>
 
-    </div>
+        </div>
 
-    <div id="calendrier" class="schedule"></div>
+        <div class="filters">
 
-  </section>
+            <label for="recherche">
 
-  <section class="section sources" id="sources">
+                Rechercher un article
 
-    <div class="section-title">
+                <input id="recherche"
+                       type="search"
+                       placeholder="Titre, thème ou mot-clé…">
 
-      <p class="eyebrow">Notre démarche</p>
+            </label>
 
-      <h2>La mémoire exige de la rigueur.</h2>
+            <label for="categorie">
 
-      <p>
-        Nos recherches privilégient les travaux scientifiques, les sources africaines et le croisement des témoignages et des documents.
-      </p>
+                Rubrique
 
-    </div>
+                <select id="categorie">
 
-    <div class="source-grid">
+                    <option value="">
+                        Toutes les rubriques
+                    </option>
 
-      <a href="https://www.unesco.org/fr/general-history-africa"
-         target="_blank"
-         rel="noopener noreferrer">
+                    <option value="Présentation">
+                        Présentation
+                    </option>
 
-        <strong>UNESCO</strong>
+                </select>
 
-        <span>Histoire générale de l’Afrique ↗</span>
+            </label>
 
-      </a>
+        </div>
 
-      <a href="https://www.acalan.org/"
-         target="_blank"
-         rel="noopener noreferrer">
+        <p id="resultats"
+           aria-live="polite"
+           class="results">
+        </p>
 
-        <strong>Académie africaine des langues</strong>
+        <div id="articles"></div>
 
-        <span>Langues et patrimoine linguistique ↗</span>
+        <noscript>
 
-      </a>
+            Activez JavaScript pour consulter
+            les publications.
 
-      <a href="https://sahistory.org.za/"
-         target="_blank"
-         rel="noopener noreferrer">
+        </noscript>
 
-        <strong>South African History Online</strong>
+    </section>
 
-        <span>Histoire et documentation ↗</span>
+    <!-- ACADÉMIE -->
 
-      </a>
+    <section class="section" id="academie">
 
-      <a href="https://whc.unesco.org/"
-         target="_blank"
-         rel="noopener noreferrer">
+        <div class="section-title">
 
-        <strong>Patrimoine mondial</strong>
+            <p class="eyebrow">
+                Éducation et transmission
+            </p>
 
-        <span>Sites culturels et naturels ↗</span>
+            <h2>🎓 Académie ALKEBULAN</h2>
 
-      </a>
+            <p>
 
-      <a href="https://www.iucnredlist.org/"
-         target="_blank"
-         rel="noopener noreferrer">
+                Apprendre, développer son esprit
+                critique et transmettre les connaissances.
 
-        <strong>UICN</strong>
+            </p>
 
-        <span>Biodiversité et conservation ↗</span>
+        </div>
 
-      </a>
+        <div class="information-grid">
 
-      <a href="https://www.britishmuseum.org/"
-         target="_blank"
-         rel="noopener noreferrer">
+            <div class="information-card">
 
-        <strong>British Museum</strong>
+                <h3>📚 Histoire et civilisations</h3>
 
-        <span>Collections et archéologie ↗</span>
+                <p>
 
-      </a>
+                    Étudier les grandes périodes
+                    historiques et les civilisations
+                    africaines.
 
-    </div>
+                </p>
 
-    <p class="notice">
+                <a class="button"
+                   href="#publications"
+                   data-category="Royaumes et empires">
 
-      Nous distinguons les faits historiques, les traditions orales,
-      les croyances et les hypothèses. Le nom ALKEBULAN est employé
-      à titre symbolique ; son origine antique n’est pas historiquement
-      établie.
+                    Apprendre
 
-    </p>
+                </a>
 
-  </section>
+            </div>
 
-  <section class="about" id="apropos">
+            <div class="information-card">
 
-    <div>
+                <h3>🗣️ Langues africaines</h3>
 
-      <p class="eyebrow">À propos</p>
+                <p>
 
-      <h2>Un patrimoine à transmettre.</h2>
+                    Découvrir les langues,
+                    leurs expressions et leurs origines.
 
-      <p>
-        ALKEBULAN est un média culturel et éducatif indépendant fondé le 19 décembre 2026 par Jimmy Jean Charles Kaisse (JJCK).
-      </p>
+                </p>
 
-    </div>
+                <a class="button"
+                   href="#publications"
+                   data-category="Peuples et langues">
 
-    <img src="assets/couverture.png"
-         width="1672"
-         height="941"
-         loading="lazy"
-         alt="Identité graphique officielle ALKEBULAN.">
+                    Découvrir
 
-  </section>
+                </a>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🔎 Esprit critique</h3>
+
+                <p>
+
+                    Apprendre à distinguer
+                    une information, une opinion,
+                    une hypothèse et une preuve.
+
+                </p>
+
+                <a class="button"
+                   href="#verification">
+
+                    Comprendre
+
+                </a>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>💡 Sciences et innovation</h3>
+
+                <p>
+
+                    Explorer les inventions,
+                    les connaissances et les solutions
+                    de demain.
+
+                </p>
+
+                <a class="button"
+                   href="#idealab">
+
+                    Explorer
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- IDEALAB -->
+
+    <section class="section" id="idealab">
+
+        <div class="section-title">
+
+            <p class="eyebrow">
+                Laboratoire participatif
+            </p>
+
+            <h2>💡 ALKEBULAN IDEALAB</h2>
+
+            <p>
+
+                Transformer les connaissances
+                en propositions concrètes.
+
+            </p>
+
+        </div>
+
+        <article class="project-panel">
+
+            <span class="project-status">
+                E — PROPOSITION À ÉTUDIER
+            </span>
+
+            <h3>Projet N° 001</h3>
+
+            <p>
+                🇧🇫 Burkina Faso
+            </p>
+
+            <h3>
+
+                L’eau, l’agriculture et
+                l’autonomie alimentaire
+
+            </h3>
+
+            <p>
+
+                Comment développer des systèmes
+                communautaires d’irrigation utilisant
+                l’énergie solaire et adaptés
+                aux besoins des populations locales ?
+
+            </p>
+
+            <h4>Les pistes à étudier</h4>
+
+            <ul class="project-list">
+
+                <li>Énergie solaire.</li>
+
+                <li>Récupération des eaux de pluie.</li>
+
+                <li>Irrigation économe en eau.</li>
+
+                <li>Formation des agriculteurs.</li>
+
+                <li>
+
+                    Fabrication et entretien
+                    local des équipements.
+
+                </li>
+
+            </ul>
+
+            <h4>Études nécessaires</h4>
+
+            <ul class="project-list">
+
+                <li>
+
+                    Analyse des ressources
+                    disponibles en eau.
+
+                </li>
+
+                <li>
+
+                    Consultation des agriculteurs
+                    et des communautés locales.
+
+                </li>
+
+                <li>Étude environnementale.</li>
+
+                <li>Estimation des coûts.</li>
+
+                <li>Étude de faisabilité technique.</li>
+
+            </ul>
+
+            <div class="documentary-status">
+
+                <strong>
+                    Statut documentaire
+                </strong>
+
+                <p>
+
+                    Cette proposition reste à étudier.
+                    Aucun résultat expérimental,
+                    financement ou budget validé
+                    n’est annoncé.
+
+                </p>
+
+            </div>
+
+            <h4>Participer à la réflexion</h4>
+
+            <p>
+
+                Vous êtes agriculteur, étudiant,
+                ingénieur, artisan ou enseignant ?
+
+                Partagez vos connaissances et
+                vos propositions sur notre page Facebook.
+
+            </p>
+
+            <a class="button"
+               href="https://www.facebook.com/share/1DBopL2CFX/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Rejoindre la discussion →
+
+            </a>
+
+            <p class="credit">
+
+                Projet proposé par ALKEBULAN — JJCK.
+                Décembre 2026.
+
+            </p>
+
+        </article>
+
+    </section>
+
+    <!-- DÉVELOPPEMENT -->
+
+    <section class="section" id="developpement">
+
+        <div class="section-title">
+
+            <p class="eyebrow">
+                Un pays, un problème, une solution
+            </p>
+
+            <h2>📈 Développement de l’Afrique</h2>
+
+            <p>
+
+                Étudier les besoins locaux et rechercher
+                des solutions adaptées aux populations.
+
+            </p>
+
+        </div>
+
+        <div class="information-grid">
+
+            <div class="information-card">
+
+                <h3>🌾 Agriculture</h3>
+
+                <p>
+
+                    Autonomie alimentaire,
+                    transformation locale et
+                    production durable.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>💧 Eau</h3>
+
+                <p>
+
+                    Préservation des ressources,
+                    accès à l’eau et irrigation.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>☀️ Énergie</h3>
+
+                <p>
+
+                    Énergies renouvelables,
+                    autonomie et maintenance locale.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🏭 Industrie</h3>
+
+                <p>
+
+                    Transformation des ressources,
+                    fabrication locale, formation
+                    et création d’emplois.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>💻 Technologies</h3>
+
+                <p>
+
+                    Innovation numérique,
+                    logiciels, sciences
+                    et transmission des compétences.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🏫 Éducation</h3>
+
+                <p>
+
+                    Accessibilité des connaissances,
+                    apprentissage et formation.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AFRIQUE 2050 -->
+
+    <section class="section" id="afrique2050">
+
+        <div class="section-title">
+
+            <p class="eyebrow">
+                Imaginer et construire
+            </p>
+
+            <h2>🌍 Afrique 2050</h2>
+
+            <p>
+
+                Un espace de réflexion consacré
+                aux futurs possibles du continent.
+
+            </p>
+
+        </div>
+
+        <div class="information-grid">
+
+            <div class="information-card">
+
+                <h3>Les villes de demain</h3>
+
+                <p>
+
+                    Imaginer des villes durables,
+                    accessibles et adaptées
+                    aux réalités locales.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>L’autonomie technologique</h3>
+
+                <p>
+
+                    Encourager la recherche,
+                    l’innovation et la production locale.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>La coopération</h3>
+
+                <p>
+
+                    Favoriser les échanges de connaissances
+                    entre les peuples et les pays.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>Les générations futures</h3>
+
+                <p>
+
+                    Préserver les ressources,
+                    transmettre les savoirs
+                    et respecter la diversité culturelle.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <p class="notice">
+
+            Afrique 2050 présente des pistes
+            de réflexion et non des prédictions certaines.
+
+        </p>
+
+    </section>
+
+    <!-- CHARTE DOCUMENTAIRE -->
+
+    <section class="section" id="verification">
+
+        <div class="section-title">
+
+            <p class="eyebrow">
+                Notre charte éditoriale
+            </p>
+
+            <h2>🛡️ Vérification documentaire</h2>
+
+            <p>
+
+                Une information n’est pas nécessairement
+                une vérité. Nous encourageons
+                la recherche et l’esprit critique.
+
+            </p>
+
+        </div>
+
+        <div class="information-grid">
+
+            <div class="information-card">
+
+                <h3>🟢 A — Documenté</h3>
+
+                <p>
+
+                    Information étayée par des sources
+                    solides et concordantes.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🟡 B — Partiellement documenté</h3>
+
+                <p>
+
+                    Information crédible nécessitant
+                    des recherches complémentaires.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🟠 C — Hypothèse</h3>
+
+                <p>
+
+                    Interprétation qui n’est pas
+                    définitivement établie.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🔵 D — Tradition orale</h3>
+
+                <p>
+
+                    Récit transmis au sein
+                    d’une communauté.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🟣 E — Proposition</h3>
+
+                <p>
+
+                    Idée nécessitant des études
+                    ou une expérimentation.
+
+                </p>
+
+            </div>
+
+            <div class="information-card">
+
+                <h3>🔴 F — Réfuté</h3>
+
+                <p>
+
+                    Affirmation contredite par
+                    des preuves suffisamment solides.
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <p class="notice">
+
+            Notre démarche consiste à identifier
+            l’origine des informations, examiner
+            les sources, rechercher leur concordance,
+            signaler les incertitudes et corriger
+            les erreurs lorsqu’elles sont identifiées.
+
+        </p>
+
+    </section>
+
+    <!-- PROGRAMME EXISTANT -->
+
+    <section class="section" id="programme">
+
+        <div class="section-title">
+
+            <p class="eyebrow">
+                Notre rendez-vous quotidien
+            </p>
+
+            <h2>Programme de la semaine</h2>
+
+        </div>
+
+        <div id="calendrier"
+             class="schedule">
+        </div>
+
+    </section>
+
+    <!-- SOURCES DOCUMENTAIRES -->
+
+    <section class="section sources" id="sources">
+
+        <div class="section-title">
+
+            <p class="eyebrow">
+                Recherche documentaire
+            </p>
+
+            <h2>Nos sources de référence</h2>
+
+        </div>
+
+        <div class="source-grid">
+
+            <a href="https://www.unesco.org/fr/general-history-africa"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>UNESCO</strong>
+
+                <span>
+                    Histoire générale de l’Afrique ↗
+                </span>
+
+            </a>
+
+            <a href="https://www.acalan.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>
+                    Académie africaine des langues
+                </strong>
+
+                <span>Patrimoine linguistique ↗</span>
+
+            </a>
+
+            <a href="https://sahistory.org.za/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>
+                    South African History Online
+                </strong>
+
+                <span>Histoire et documentation ↗</span>
+
+            </a>
+
+            <a href="https://whc.unesco.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>Patrimoine mondial</strong>
+
+                <span>
+
+                    Sites culturels et naturels ↗
+
+                </span>
+
+            </a>
+
+            <a href="https://www.iucnredlist.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>UICN</strong>
+
+                <span>Biodiversité et conservation ↗</span>
+
+            </a>
+
+            <a href="https://www.britishmuseum.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                <strong>British Museum</strong>
+
+                <span>Collections et archéologie ↗</span>
+
+            </a>
+
+        </div>
+
+        <p class="notice">
+
+            Nous distinguons les faits historiques,
+            les traditions orales, les croyances
+            et les hypothèses.
+
+            Le nom ALKEBULAN est employé à titre
+            symbolique. Son origine antique
+            n’est pas historiquement établie.
+
+        </p>
+
+    </section>
+
+    <!-- À PROPOS -->
+
+    <section class="about" id="apropos">
+
+        <div>
+
+            <p class="eyebrow">
+                Notre identité
+            </p>
+
+            <h2>
+
+                Un patrimoine à transmettre.
+                Un avenir à construire.
+
+            </h2>
+
+            <p>
+
+                ALKEBULAN est un média culturel
+                et éducatif indépendant fondé
+                le 19 décembre 2026 par
+                Jimmy Jean Charles Kaisse (JJCK).
+
+            </p>
+
+            <p>
+
+                Connaître ses origines,
+                comprendre le présent,
+                transmettre l’avenir.
+
+            </p>
+
+        </div>
+
+        <img src="assets/couverture.png"
+             loading="lazy"
+             alt="Identité graphique ALKEBULAN">
+
+    </section>
 
 </main>
 
 <footer>
 
-  <span>
-    © 2026 ALKEBULAN — Jimmy Jean Charles Kaisse (JJCK)
-  </span>
+    <span>
 
-  <a href="#accueil">Retour en haut ↑</a>
+        © 2026 ALKEBULAN —
+        Jimmy Jean Charles Kaisse (JJCK)
+
+    </span>
+
+    <a href="#accueil">
+        Retour en haut ↑
+    </a>
 
 </footer>
+
+<script>
+
+    document.addEventListener(
+        'DOMContentLoaded',
+        function () {
+
+            const links =
+                document.querySelectorAll(
+                    '[data-category]'
+                );
+
+            links.forEach(function (link) {
+
+                link.addEventListener(
+                    'click',
+                    function () {
+
+                        const category =
+                            document.getElementById(
+                                'categorie'
+                            );
+
+                        const search =
+                            document.getElementById(
+                                'recherche'
+                            );
+
+                        if (!category || !search) {
+                            return;
+                        }
+
+                        search.value = '';
+
+                        category.value =
+                            link.dataset.category;
+
+                        category.dispatchEvent(
+                            new Event('change', {
+                                bubbles: true
+                            })
+                        );
+
+                    }
+                );
+
+            });
+
+        }
+    );
+
+</script>
 
 </body>
 </html>
